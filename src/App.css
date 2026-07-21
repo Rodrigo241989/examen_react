@@ -1,0 +1,12 @@
+.nav-link {
+  color: #ddd;
+}
+
+.nav-link:hover {
+  color: #fff;
+}
+
+.card-img-top {
+  height: 150px;
+  object-fit: cover;
+}
